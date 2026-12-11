@@ -1,0 +1,10 @@
+Md = [0 16 13 0 0 0;
+      0 0 10 12 0 0;
+      0 4 0 0 14 0;
+      0 0 9 0 0 20;
+      0 0 0 7 0 4;
+      0 0 0 0 0 0];
+Mf = zeros(size(Md));
+[flotmax, Mf] = ford_fulkerson(Md, Mf, 1, 6);
+fprintf('Le flot maximal est : %d\n', flotmax);
+disp(Mf);

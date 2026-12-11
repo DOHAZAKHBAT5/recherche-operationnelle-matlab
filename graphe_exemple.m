@@ -1,0 +1,10 @@
+M=[0 2 inf inf 5 inf inf inf inf inf;
+   2 0 3 inf inf 1 inf inf inf inf;
+   inf 3 0 2 inf inf inf inf inf inf;
+   inf inf 2 0 inf 5 inf inf 5 inf;
+   5 inf inf inf 0 1 1 inf inf inf;
+   inf 1 inf 5 1 0 5 inf inf inf;
+   inf inf inf inf 1 5 0 2 inf inf;
+   inf inf inf inf inf inf 2 0 1 inf;
+   inf inf inf 5 inf inf inf 1 0 2;
+   inf inf inf inf inf inf inf inf 2 0];

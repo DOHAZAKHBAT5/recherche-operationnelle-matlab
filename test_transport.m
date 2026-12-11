@@ -1,0 +1,11 @@
+C = [147 121 344 552;
+     241 153 102 312;
+     451 364 557 285];
+offre = [450 450 750];
+demande = [400 450 550 250];
+A1 = coin_nord_ouest(offre, demande);
+disp(A1);
+fprintf('Coût (coin nord-ouest) : %d\n', sum(sum(A1 .* C)));
+A2 = balas_hammer(C, offre, demande);
+disp(A2);
+fprintf('Coût (Balas-Hammer) : %d\n', sum(sum(A2 .* C)));
